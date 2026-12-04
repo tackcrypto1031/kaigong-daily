@@ -1,0 +1,92 @@
+{
+  "v": 1,
+  "date": "2026-12-05",
+  "headline": {
+    "kicker": "跨機派工",
+    "title": "Orca 讓程式代理跨機分工",
+    "deck": "在桌面分派 Claude Code 與 Codex，手機也能接續回覆。",
+    "image": "img/2026-12-05.webp"
+  },
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "starsToday": 2417,
+      "starsTotal": 156394,
+      "language": "TypeScript",
+      "tagline": "跨裝置管理多個程式代理",
+      "summary": "把 Claude Code 和 Codex 的工作集中在同一處。可讓代理在各自的工作區並行，離開電腦後也能用手機回覆。",
+      "highlights": [
+        "代理分工並行",
+        "手機接收通知與回覆",
+        "逐行審查程式差異"
+      ],
+      "comment": "老闆，出門前把工作分下去，路上也能回覆代理。"
+    },
+    {
+      "rank": 2,
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "starsToday": 771,
+      "starsTotal": 332814,
+      "language": "Shell",
+      "tagline": "讓程式代理先規劃再動手",
+      "summary": "把需求釐清、設計確認、實作計畫與測試串成可重複使用的流程，讓代理分工實作並逐步審查。",
+      "highlights": [
+        "動工前確認設計",
+        "測試先行",
+        "子代理實作與審查"
+      ],
+      "comment": "老闆，先把規格講清楚，少一輪改到半夜。"
+    },
+    {
+      "rank": 3,
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "starsToday": 743,
+      "starsTotal": 339487,
+      "language": "Shell",
+      "tagline": "可拆開使用的工程技能",
+      "summary": "作者整理日常開發用的代理技能，把釐清需求、測試驅動開發與除錯拆成小工具，可按專案需要選用。",
+      "highlights": [
+        "釐清需求與設計",
+        "測試驅動開發",
+        "可分開選用技能"
+      ],
+      "comment": "老闆，不必整套搬來，先挑最常卡住的一步。"
+    },
+    {
+      "rank": 4,
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "starsToday": 732,
+      "starsTotal": 316564,
+      "language": "JavaScript",
+      "tagline": "程式代理的技能與記憶工具箱",
+      "summary": "為 Claude Code、Codex 等工具整理專用代理、技能與規則。不同平台可用的記憶和自動檢查功能不同。",
+      "highlights": [
+        "規劃與審查代理",
+        "整理工作階段摘要",
+        "檢查代理工具設定"
+      ],
+      "comment": "老闆，換工具前先對一下支援項目，省得白裝。"
+    },
+    {
+      "rank": 5,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "starsToday": 613,
+      "starsTotal": 158755,
+      "language": "Python",
+      "tagline": "為介面選配色與字體",
+      "summary": "從產品類型產生設計系統建議，提供配色、字體搭配與版面參考，也收錄無障礙和表單互動檢查項目。",
+      "highlights": [
+        "依產品類型建議風格",
+        "配色與字體搭配",
+        "無障礙與表單指南"
+      ],
+      "comment": "老闆，做新介面前拿它對一下配色和字級。"
+    }
+  ]
+}
