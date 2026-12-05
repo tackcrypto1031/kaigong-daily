@@ -1,92 +1,91 @@
 {
   "v": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "headline": {
-    "kicker": "跨機派工",
-    "title": "Orca 讓程式代理跨機分工",
-    "deck": "在桌面分派 Claude Code 與 Codex，手機也能接續回覆。",
-    "image": "img/2026-12-05.webp"
+    "kicker": "遠端接力",
+    "title": "Orca 把程式代理帶到手機",
+    "deck": "桌面派工、遠端執行，離開座位也能用手機回覆代理。",
+    "image": "img/2026-12-06.webp"
   },
   "repos": [
     {
       "rank": 1,
       "repo": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
-      "starsToday": 2417,
-      "starsTotal": 156394,
+      "starsToday": 1870,
+      "starsTotal": 158188,
       "language": "TypeScript",
-      "tagline": "跨裝置管理多個程式代理",
-      "summary": "把 Claude Code 和 Codex 的工作集中在同一處。可讓代理在各自的工作區並行，離開電腦後也能用手機回覆。",
+      "tagline": "在桌面分工，在手機接手",
+      "summary": "Orca 將 Claude Code 和 Codex 的工作集中管理，可為不同任務開工作區，也能從手機查看進度和回覆。",
       "highlights": [
-        "代理分工並行",
-        "手機接收通知與回覆",
-        "逐行審查程式差異"
+        "分派工作給多個代理",
+        "透過手機追蹤任務",
+        "在桌面審查程式差異"
       ],
-      "comment": "老闆，出門前把工作分下去，路上也能回覆代理。"
+      "comment": "老闆，幾個任務一起跑，有問題再回頭看。"
     },
     {
       "rank": 2,
-      "repo": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "starsToday": 771,
-      "starsTotal": 332814,
-      "language": "Shell",
-      "tagline": "讓程式代理先規劃再動手",
-      "summary": "把需求釐清、設計確認、實作計畫與測試串成可重複使用的流程，讓代理分工實作並逐步審查。",
+      "repo": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "starsToday": 1682,
+      "starsTotal": 134721,
+      "tagline": "把介面風格寫進設計規範",
+      "summary": "整理多個網站的 DESIGN.md，讓程式代理有配色、字體和元件樣式的參考。可取其規則，不必照抄整頁。",
       "highlights": [
-        "動工前確認設計",
-        "測試先行",
-        "子代理實作與審查"
+        "多種設計規範範例",
+        "可直接閱讀的文字檔",
+        "配色與元件樣式參考"
       ],
-      "comment": "老闆，先把規格講清楚，少一輪改到半夜。"
+      "comment": "老闆，先挑一套字級和間距，介面才不會各做各的。"
     },
     {
       "rank": 3,
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "starsToday": 743,
-      "starsTotal": 339487,
+      "starsToday": 1117,
+      "starsTotal": 340434,
       "language": "Shell",
-      "tagline": "可拆開使用的工程技能",
-      "summary": "作者整理日常開發用的代理技能，把釐清需求、測試驅動開發與除錯拆成小工具，可按專案需要選用。",
+      "tagline": "可按需選用的工程技能",
+      "summary": "把需求釐清、測試驅動開發與除錯拆成獨立技能。可以從眼前最卡的一環開始，不必換掉整套工作流程。",
       "highlights": [
-        "釐清需求與設計",
+        "用提問釐清規格",
         "測試驅動開發",
-        "可分開選用技能"
+        "逐步縮小錯誤範圍"
       ],
-      "comment": "老闆，不必整套搬來，先挑最常卡住的一步。"
+      "comment": "老闆，除錯先抓到重現步驟，比猜原因省事。"
     },
     {
       "rank": 4,
-      "repo": "affaan-m/ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "starsToday": 732,
-      "starsTotal": 316564,
-      "language": "JavaScript",
-      "tagline": "程式代理的技能與記憶工具箱",
-      "summary": "為 Claude Code、Codex 等工具整理專用代理、技能與規則。不同平台可用的記憶和自動檢查功能不同。",
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "starsToday": 969,
+      "starsTotal": 18152,
+      "language": "TypeScript",
+      "tagline": "把模型輸出變成互動介面",
+      "summary": "以 OpenUI Lang 描述圖表、表單等元件，讓應用在模型輸出時逐步呈現介面，也可接自己的元件。",
       "highlights": [
-        "規劃與審查代理",
-        "整理工作階段摘要",
-        "檢查代理工具設定"
+        "串流呈現介面",
+        "提供圖表與表單元件",
+        "支援 React 等框架"
       ],
-      "comment": "老闆，換工具前先對一下支援項目，省得白裝。"
+      "comment": "老闆，下次要問玩家三個選項，不一定得擠成一段字。"
     },
     {
       "rank": 5,
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "starsToday": 613,
-      "starsTotal": 158755,
-      "language": "Python",
-      "tagline": "為介面選配色與字體",
-      "summary": "從產品類型產生設計系統建議，提供配色、字體搭配與版面參考，也收錄無障礙和表單互動檢查項目。",
+      "repo": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "starsToday": 787,
+      "starsTotal": 51934,
+      "language": "C++",
+      "tagline": "在自己的電腦跑模型",
+      "summary": "提供本機推論引擎、桌面介面與模型套件，可做聊天、寫程式與處理圖片。模型大小要配合顯示記憶體。",
       "highlights": [
-        "依產品類型建議風格",
-        "配色與字體搭配",
-        "無障礙與表單指南"
+        "支援多種作業系統",
+        "提供不同大小的模型套件",
+        "可搭配程式開發工具"
       ],
-      "comment": "老闆，做新介面前拿它對一下配色和字級。"
+      "comment": "老闆，先看顯示記憶體再挑模型，省得載完才發現裝不下。"
     }
   ]
 }

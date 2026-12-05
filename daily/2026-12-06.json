@@ -1,0 +1,91 @@
+{
+  "v": 1,
+  "date": "2026-12-06",
+  "headline": {
+    "kicker": "遠端接力",
+    "title": "Orca 把程式代理帶到手機",
+    "deck": "桌面派工、遠端執行，離開座位也能用手機回覆代理。",
+    "image": "img/2026-12-06.webp"
+  },
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "starsToday": 1870,
+      "starsTotal": 158188,
+      "language": "TypeScript",
+      "tagline": "在桌面分工，在手機接手",
+      "summary": "Orca 將 Claude Code 和 Codex 的工作集中管理，可為不同任務開工作區，也能從手機查看進度和回覆。",
+      "highlights": [
+        "分派工作給多個代理",
+        "透過手機追蹤任務",
+        "在桌面審查程式差異"
+      ],
+      "comment": "老闆，幾個任務一起跑，有問題再回頭看。"
+    },
+    {
+      "rank": 2,
+      "repo": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "starsToday": 1682,
+      "starsTotal": 134721,
+      "tagline": "把介面風格寫進設計規範",
+      "summary": "整理多個網站的 DESIGN.md，讓程式代理有配色、字體和元件樣式的參考。可取其規則，不必照抄整頁。",
+      "highlights": [
+        "多種設計規範範例",
+        "可直接閱讀的文字檔",
+        "配色與元件樣式參考"
+      ],
+      "comment": "老闆，先挑一套字級和間距，介面才不會各做各的。"
+    },
+    {
+      "rank": 3,
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "starsToday": 1117,
+      "starsTotal": 340434,
+      "language": "Shell",
+      "tagline": "可按需選用的工程技能",
+      "summary": "把需求釐清、測試驅動開發與除錯拆成獨立技能。可以從眼前最卡的一環開始，不必換掉整套工作流程。",
+      "highlights": [
+        "用提問釐清規格",
+        "測試驅動開發",
+        "逐步縮小錯誤範圍"
+      ],
+      "comment": "老闆，除錯先抓到重現步驟，比猜原因省事。"
+    },
+    {
+      "rank": 4,
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "starsToday": 969,
+      "starsTotal": 18152,
+      "language": "TypeScript",
+      "tagline": "把模型輸出變成互動介面",
+      "summary": "以 OpenUI Lang 描述圖表、表單等元件，讓應用在模型輸出時逐步呈現介面，也可接自己的元件。",
+      "highlights": [
+        "串流呈現介面",
+        "提供圖表與表單元件",
+        "支援 React 等框架"
+      ],
+      "comment": "老闆，下次要問玩家三個選項，不一定得擠成一段字。"
+    },
+    {
+      "rank": 5,
+      "repo": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "starsToday": 787,
+      "starsTotal": 51934,
+      "language": "C++",
+      "tagline": "在自己的電腦跑模型",
+      "summary": "提供本機推論引擎、桌面介面與模型套件，可做聊天、寫程式與處理圖片。模型大小要配合顯示記憶體。",
+      "highlights": [
+        "支援多種作業系統",
+        "提供不同大小的模型套件",
+        "可搭配程式開發工具"
+      ],
+      "comment": "老闆，先看顯示記憶體再挑模型，省得載完才發現裝不下。"
+    }
+  ]
+}
